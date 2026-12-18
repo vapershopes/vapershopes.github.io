@@ -1,7 +1,7 @@
 // Razz Bar 60K · tienda (clientes) y panel de vendedor.
 // El stock vive en stock.json, en este mismo repositorio de GitHub.
 {
-const OWNER = 'mecaont', REPO = 'razzbar', BRANCH = 'main', FILE = 'stock.json';
+const OWNER = 'vapershopes', REPO = 'vapershopes.github.io', BRANCH = 'main', FILE = 'stock.json';
 const API = `https://api.github.com/repos/${OWNER}/${REPO}/contents/${FILE}`;
 const MODE = document.body.dataset.mode;
 const $ = id => document.getElementById(id);
@@ -121,8 +121,8 @@ function seller() {
       <p>Para guardar el stock hace falta una clave de tu cuenta de GitHub. Solo se pide una vez por dispositivo y se queda guardada aquí.</p>
       <ol class="steps">
         <li>Abre <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">github.com/settings/personal-access-tokens/new</a>.</li>
-        <li>Nombre: «razzbar». Caducidad: la que quieras (por ejemplo, 1 año).</li>
-        <li>En «Repository access» elige «Only select repositories» y marca <b>razzbar</b>.</li>
+        <li>Nombre: «vapershop». En «Resource owner» elige <b>vapershopes</b>. Caducidad: la que quieras (por ejemplo, 1 año).</li>
+        <li>En «Repository access» elige «Only select repositories» y marca <b>vapershopes.github.io</b>.</li>
         <li>En «Permissions» → «Contents» elige <b>Read and write</b>.</li>
         <li>Pulsa «Generate token», cópialo y pégalo aquí.</li>
       </ol>
@@ -137,7 +137,7 @@ function seller() {
         const r = await fetch(`https://api.github.com/repos/${OWNER}/${REPO}`, {headers: {Authorization: 'Bearer ' + v, Accept: 'application/vnd.github+json'}});
         const j = await r.json();
         if (!r.ok) throw new Error(j.message || r.status);
-        if (!j.permissions?.push) throw new Error('la clave no tiene permiso de escritura en razzbar');
+        if (!j.permissions?.push) throw new Error('la clave no tiene permiso de escritura en el repositorio');
         store.set('rbToken', v);
         keyBox();
       } catch (e) { $('kMsg').textContent = 'No vale: ' + e.message; }
