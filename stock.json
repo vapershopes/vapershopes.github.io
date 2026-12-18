@@ -1,0 +1,106 @@
+{
+ "shop": "Razz Bar 60K",
+ "igs": [
+  "molii09_",
+  "28barberstudio"
+ ],
+ "price": 13,
+ "flavors": [
+  {
+   "id": "strawberry-ice",
+   "name": "Strawberry Ice",
+   "color": "#ee486e",
+   "stock": 1
+  },
+  {
+   "id": "strawberry-kiwi",
+   "name": "Strawberry Kiwi",
+   "color": "#de3c78",
+   "on": true
+  },
+  {
+   "id": "strawberry-mango",
+   "name": "Strawberry Mango",
+   "color": "#f58723",
+   "on": true
+  },
+  {
+   "id": "strawberry-raspberry-cherry-ice",
+   "name": "Strawberry Raspberry Cherry Ice",
+   "color": "#c440a8",
+   "on": true
+  },
+  {
+   "id": "mixed-berries",
+   "name": "Mixed Berries",
+   "color": "#3caf6e",
+   "on": true
+  },
+  {
+   "id": "blueberry-watermelon",
+   "name": "Blueberry Watermelon",
+   "color": "#4664e1",
+   "on": true
+  },
+  {
+   "id": "blueberry-sour-raspberry",
+   "name": "Blueberry Sour Raspberry",
+   "color": "#3c78d7",
+   "on": true
+  },
+  {
+   "id": "summer-dream",
+   "name": "Summer Dream",
+   "color": "#2d55be",
+   "on": true
+  },
+  {
+   "id": "pineapple-coconut",
+   "name": "Pineapple Coconut",
+   "color": "#e8aa14",
+   "on": true
+  },
+  {
+   "id": "coco-loco",
+   "name": "Coco Loco",
+   "color": "#d7a01e",
+   "on": true
+  },
+  {
+   "id": "coconut-breeze",
+   "name": "Coconut Breeze",
+   "color": "#5aaa3c",
+   "on": true
+  },
+  {
+   "id": "juicy-peach-ice",
+   "name": "Juicy Peach Ice",
+   "color": "#f09628",
+   "on": true
+  },
+  {
+   "id": "pink-lemonade",
+   "name": "Pink Lemonade",
+   "color": "#eb5f8c",
+   "on": true
+  },
+  {
+   "id": "gummy-bear",
+   "name": "Gummy Bear",
+   "color": "#825ac8",
+   "on": true
+  },
+  {
+   "id": "cheese-cake",
+   "name": "Cheese Cake",
+   "color": "#28a5c8",
+   "on": true
+  },
+  {
+   "id": "cola-ice",
+   "name": "Cola Ice",
+   "color": "#c83732",
+   "on": true
+  }
+ ]
+}
